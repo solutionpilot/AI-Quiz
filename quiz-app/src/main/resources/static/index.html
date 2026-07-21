@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Quiz Generator</h1>
+    <p class="subtitle">Upload a file and generate a quiz from its content.</p>
+
+    <form id="uploadForm">
+        <label for="file">File (PDF, DOCX, TXT, PPTX, etc.)</label>
+        <input type="file" id="file" name="file" required>
+
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty" name="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <label for="count">Number of questions (10 - 40)</label>
+        <input type="number" id="count" name="count" min="10" max="40" value="10" required>
+
+        <button type="submit" id="submitBtn">Generate Quiz</button>
+    </form>
+
+    <div id="status" class="status"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
